@@ -1,0 +1,16 @@
+<suitelet scriptid="customscript_cab_novoline">
+  <name>CAB - NovoLine Production Planning</name>
+  <notifyowner>F</notifyowner>
+  <description>NovoLine production planning Suitelet. Serves the NovoLine UI for work order management, floor plan visualisation, and Andon board.</description>
+  <scriptfile>[/SuiteScripts/cab/suitelet/cab_novoline_suitelet.js]</scriptfile>
+  <isinactive>F</isinactive>
+  <scriptdeployments>
+    <scriptdeployment scriptid="customdeploy_cab_novoline">
+      <status>RELEASED</status>
+      <title>CAB - NovoLine Production Planning</title>
+      <loglevel>DEBUG</loglevel>
+      <audslctrole>ADMINISTRATOR</audslctrole>
+      <allroles>T</allroles>
+    </scriptdeployment>
+  </scriptdeployments>
+</suitelet>
